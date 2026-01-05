@@ -1,0 +1,12 @@
+int main() {
+    int x, y, z;
+    float a, b;
+    x = 10;
+    y = 20;
+    z = (x + y)-1;
+    a = 3.14;
+    b = 3.14;
+    b = itof(x);
+    x = ftoi(a);
+    return x;
+}
